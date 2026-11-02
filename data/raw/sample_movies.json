@@ -1,0 +1,59 @@
+
+[
+  {
+    "id": "m1",
+    "title": "Inception",
+    "year": 2010,
+    "genres": ["Science Fiction", "Action", "Thriller"],
+    "overview": "A thief enters people's dreams to steal secrets and is offered a chance to perform an unusual mission."
+  },
+  {
+    "id": "m2",
+    "title": "Interstellar",
+    "year": 2014,
+    "genres": ["Science Fiction", "Drama", "Adventure"],
+    "overview": "Explorers travel beyond Earth in search of a future for humanity."
+  },
+  {
+    "id": "m3",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genres": ["Action", "Crime", "Drama"],
+    "overview": "Batman faces a dangerous criminal who challenges Gotham City's sense of order."
+  },
+  {
+    "id": "m4",
+    "title": "The Matrix",
+    "year": 1999,
+    "genres": ["Science Fiction", "Action"],
+    "overview": "A programmer discovers that the world he knows is a simulated reality."
+  },
+  {
+    "id": "m5",
+    "title": "Avatar",
+    "year": 2009,
+    "genres": ["Science Fiction", "Adventure", "Action"],
+    "overview": "A former soldier becomes involved in the struggle over an alien world's future."
+  },
+  {
+    "id": "m6",
+    "title": "Titanic",
+    "year": 1997,
+    "genres": ["Drama", "Romance"],
+    "overview": "Two young people fall in love aboard a famous ocean liner."
+  },
+  {
+    "id": "m7",
+    "title": "The Avengers",
+    "year": 2012,
+    "genres": ["Action", "Science Fiction", "Adventure"],
+    "overview": "A team of heroes unites to defend Earth against a major threat."
+  },
+  {
+    "id": "m8",
+    "title": "Jurassic Park",
+    "year": 1993,
+    "genres": ["Adventure", "Science Fiction", "Thriller"],
+    "overview": "Visitors encounter living dinosaurs at an extraordinary theme park."
+  }
+]
